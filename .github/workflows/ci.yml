@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Restore packages
+        run: dotnet restore StorySpoilQAExam2026.sln
+
+      - name: Build solution
+        run: dotnet build StorySpoilQAExam2026.sln --configuration Release --no-restore
+
+      - name: Run tests
+        run: dotnet test StorySpoilQAExam2026.sln --configuration Release --no-build

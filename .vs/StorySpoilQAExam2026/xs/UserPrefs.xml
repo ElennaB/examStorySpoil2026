@@ -1,0 +1,26 @@
+﻿<Properties StartupConfiguration="{F5724B6A-633C-493E-8AE7-3FB95D04CB07}|Default">
+  <MonoDevelop.Ide.DebuggingService.Breakpoints />
+  <MonoDevelop.Ide.ItemProperties.StorySpoilQAExam2026 PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="StorySpoilQAExam2026/UnitTest1.cs">
+    <Files>
+      <File FileName="StorySpoilQAExam2026/UnitTest1.cs" Line="168" Column="1" />
+      <File FileName="StorySpoilQAExam2026/DTO/ApiResponseDTO.cs" Line="16" Column="1" />
+      <File FileName="StorySpoilQAExam2026/DTO/StoryDTO.cs" Line="18" Column="2" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="StorySpoilQAExam2026" expanded="True" selected="True" />
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.UnitTesting.TestPad">
+        <State name="__root__">
+          <Node name="StorySpoilQAExam2026" expanded="True" selected="True" />
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+</Properties>
